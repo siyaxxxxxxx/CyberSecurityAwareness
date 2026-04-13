@@ -118,7 +118,7 @@ class Program
             System.Threading.Thread.Sleep(10);
         }
         Console.WriteLine();
-    }
+    } //added chatbot structure
 
     // this method processes users input and provides appropriate cybersecurity responses 
     // uses keyword matching to find the correct response
