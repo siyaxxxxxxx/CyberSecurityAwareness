@@ -3,6 +3,7 @@ using System;
 using System.Media;
 using System.Diagnostics;
 
+//initial version of the chatbot, includes a voice greeting, ascii logo, and basic user interaction with cybersecurity responses
 class Program
 {
     //Main method start of the program
