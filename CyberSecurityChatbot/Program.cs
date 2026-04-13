@@ -155,6 +155,6 @@ class Program
                 // standard default text for any unkown input
                 BotMessage("I didn’t understand that. Try asking about cybersecurity topics.");
             }
-        }
+        }//added interactive response handling based on what the user types in
     }
 }
