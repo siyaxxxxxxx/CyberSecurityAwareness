@@ -39,8 +39,8 @@ class Program
             {
                 Console.WriteLine("Audio error: " + ex.Message);
             }
-        }  
         }
+    } //added voice greeting feature
     //shows the chatbot title and ascii style interface
     //uses colours to make it more cool and interesting for the user
     static void ShowLogo()
