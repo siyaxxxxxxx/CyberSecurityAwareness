@@ -54,7 +54,7 @@ class Program
             Console.ForegroundColor = ConsoleColor.DarkGray;
             Console.WriteLine("Your digital safety assistant\n");
             Console.ResetColor();
-        }
+        } //added ascii logo feature
 
 
     //handles user interaction
