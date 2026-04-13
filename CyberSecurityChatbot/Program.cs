@@ -102,8 +102,9 @@ class Program
                 }
                 //sends input to response handler
                 Respond(input, name);
-            }
-        }
+        }//end of the chat loop
+    }
+    
     //displays the chatbot responses in a stled format
     //adds a typing effect to simulate a real life chatbot 
     static void BotMessage(string message)
@@ -119,7 +120,7 @@ class Program
         }
         Console.WriteLine();
     } //added chatbot structure
-
+    //handles the chatbot responses based on user input
     // this method processes users input and provides appropriate cybersecurity responses 
     // uses keyword matching to find the correct response
     static void Respond(string input, string name)
