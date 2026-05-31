@@ -1,0 +1,17 @@
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\bin\Debug\net8.0-windows\CyberSecurityChatbotGUI.exe
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\bin\Debug\net8.0-windows\CyberSecurityChatbotGUI.deps.json
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\bin\Debug\net8.0-windows\CyberSecurityChatbotGUI.runtimeconfig.json
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\bin\Debug\net8.0-windows\CyberSecurityChatbotGUI.dll
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\bin\Debug\net8.0-windows\CyberSecurityChatbotGUI.pdb
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\CyberSecurityChatbotGUI.Form1.resources
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\CyberSecurityChatbotGUI.csproj.GenerateResource.cache
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\CyberSecurityChatbotGUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\CyberSecurityChatbotGUI.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\CyberSecurityChatbotGUI.AssemblyInfo.cs
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\CyberSecurityChatbotGUI.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\CyberSecurityChatbotGUI.sourcelink.json
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\CyberSecurityChatbotGUI.dll
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\refint\CyberSecurityChatbotGUI.dll
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\CyberSecurityChatbotGUI.pdb
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\CyberSecurityChatbotGUI.genruntimeconfig.cache
+C:\Users\Student\Desktop\assignment prig\CyberSecurityChatbot\CyberSecurityChatbotGUI\obj\Debug\net8.0-windows\ref\CyberSecurityChatbotGUI.dll
